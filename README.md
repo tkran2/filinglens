@@ -1,5 +1,7 @@
 # FilingLens
 
+[CS 410 course project · Quantitative Analysis of SEC Filing Changes](cs410/README.md)
+
 **[Open the live demo](https://filinglens-m7yp8jnffuwwzny7jtpmsl.streamlit.app/)**
 
 [![Tests](https://github.com/tkran2/filinglens/actions/workflows/tests.yml/badge.svg)](https://github.com/tkran2/filinglens/actions/workflows/tests.yml)
