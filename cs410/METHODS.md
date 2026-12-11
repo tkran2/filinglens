@@ -27,7 +27,7 @@ The length cap reduces CPU time and can hide changes at the end of a long passag
 
 ## Matching evaluation
 
-The real-text reference sample contains 20 current paragraphs chosen without replacement from each of five 2024 filings using seed 410. The supplied reference labels are **assistant-reviewed and aided by an independent three-word-overlap candidate search**. They are a development reference. No independent human annotation or inter-rater agreement is claimed. The sample includes 96 retrievable counterparts, one new disclosure and three ambiguous cases. Of the counterparts, 46 have identical normalized wording and 50 have edits. The blank review sheet allows independent annotation.
+The sample contains 100 risk paragraphs, drawn without replacement from five companies’ 2024 filings (20 per company, seed 410). An assistant reviewed the labels using a separate search for shared three-word sequences to find likely matches. Of the 100 paragraphs, 96 had a prior-year match, one introduced a new disclosure, and three were ambiguous. Among the 96 matches, 46 repeated the same wording after normalization and 50 contained edits. The table reports results on those 50 separately. The labels have not had an independent human review, so inter-rater agreement is unknown. The [blank review sheet](results/review_sheet.csv) contains the same 100 queries.
 
 | Retrieval method | Real Hit@1 | Real Hit@3 | Real MRR | Hit@1 on 50 edited pairs | Synthetic Hit@1 |
 |---|---:|---:|---:|---:|---:|
